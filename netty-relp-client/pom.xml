@@ -2,7 +2,7 @@
   <modelVersion>4.0.0</modelVersion>
   
   <groupId>github.j9ra</groupId>
-  <artifactId>rsyslog-relp-client</artifactId>
+  <artifactId>netty-relp-client</artifactId>
   <version>1.0-SNAPSHOT</version>
   
   <properties>
